@@ -8,3 +8,5 @@ Brindar soluciones de Inteligencia Artificial disruptivas y de alta calidad que 
 
 ## Visión
 Ser líderes en la industria tecnológica, ofreciendo soluciones efectivas, personalizadas, adaptables , vanguardistas.
+
+[![Innovatec.jpeg](https://i.postimg.cc/x8pXFQ5n/Innovatec.jpg)]
