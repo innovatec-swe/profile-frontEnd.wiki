@@ -1,0 +1,1 @@
+En el siguiente espacio se muestra a continuación las instrucciones de manejo de nuestro proyecto 
